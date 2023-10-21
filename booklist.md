@@ -1,13 +1,13 @@
 > 工程架构类
-* 《架构即未来：现代企业可扩展的Web架构、流程和组织》- eBay  
-* 《架构真经：互联网技术架构的设计原则》 
 * 《架构整洁之道》
 * 《数据密集型应用系统设计》- Designing Data-Intensive Applications / DDIA 
+* 《Grokking-the-System-Design-Interview》
+* 《架构即未来：现代企业可扩展的Web架构、流程和组织》- eBay  
+* 《架构真经：互联网技术架构的设计原则》 
 * 《可伸缩架构：面向增长应用的高可用》- Amazon 
 * 《大型网站技术架构演进与性能优化》 - 阿里 
 * 《企业IT架构转型之道：阿里巴巴中台战略思想与架构实战》 - 阿里 
 * 《架构修炼之道：亿级网关、平台开放、分布式、微服务、容错等核心技术修炼》 - 京东 
-* 《Grokking-the-System-Design-Interview》
 * 《Redis 深度历险：核心原理与应用实践》
 * 《Lucene in Action》
 * 《Java编程思想》
