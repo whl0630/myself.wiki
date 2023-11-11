@@ -1,5 +1,5 @@
-> 工程架构类
-*《领域驱动设计：软件核心复杂性应对之道》
+> 工程架构类 
+* 《领域驱动设计：软件核心复杂性应对之道》
 * 《架构整洁之道》
 * 《数据密集型应用系统设计》- Designing Data-Intensive Applications / DDIA 
 * 《Grokking-the-System-Design-Interview》
