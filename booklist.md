@@ -1,4 +1,5 @@
 > 工程架构类 
+* 《分析模式：可复用的对象模型》 部分章节 
 * 《领域驱动设计：软件核心复杂性应对之道》
 * 《架构整洁之道》
 * 《数据密集型应用系统设计》- Designing Data-Intensive Applications / DDIA 
