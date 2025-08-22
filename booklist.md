@@ -1,4 +1,4 @@
-> 工程架构类 
+> 工程架构类
 * 《编程珠玑》第2版 
 * 《write solid code: Microsoft’s Techniques for Developing Bug-Free C Programs》1993年出版
 * 《C++沉思录：十年编程生涯的真知灼见》
